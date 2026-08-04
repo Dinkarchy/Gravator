@@ -1,0 +1,30 @@
+.navbar{
+    display: flex;
+    width: auto;
+    height: 150px;
+    background-color: black;
+    align-items: center;
+    justify-content: center;
+    position: sticky;
+    
+}
+
+.navbar ul{
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: top;
+    gap: 120px;
+    margin-right: 100px;
+    font-size: 1.4rem;
+}
+
+.img{
+    height: 130px;
+    width: 130px;
+    position: relative;
+    margin-top: 5px;
+    margin-right: 20px;
+    margin-left: 20px;
+    border: 3px solid black;
+    border-radius: 50%;
